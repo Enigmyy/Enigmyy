@@ -24,7 +24,7 @@
 
 ### `// about.exe`
 
-Welcome to **Enigmyy** — my corner of GitHub for experimenting, building, and breaking things (in the name of progress). I'm into everything from low-level systems and PC hardware tinkering to full-stack web apps, 3D modeling, and virtual reality.
+Welcome to my corner of GitHub for experimenting, building, and breaking things (in the name of progress). I'm into everything from low-level systems and PC hardware tinkering to full-stack web apps, 3D modeling, and virtual reality.
 
 - **Currently working with:** Flask, Next.js, and Azure
 - **Core interests:** PC hardware, open-source software, and VR tech
