@@ -1,17 +1,17 @@
 <div align="center">
 
 <!-- Header Banner (Uses capsule-render for a sleek animated SVG header) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:00d4ff&height=200&section=header&text=ENIGMYY&fontSize=75&fontColor=00d4ff&animation=fadeIn&fontAlignY=38&desc=Code%20%E2%80%A2%20Hardware%20%E2%80%A2%203D%20%E2%80%A2%20VR&descAlignY=60&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:00ff88&height=200&section=header&text=ENIGMYY&fontSize=75&fontColor=00ff88&animation=fadeIn&fontAlignY=38&desc=Code%20%E2%80%A2%20Hardware%20%E2%80%A2%203D%20%E2%80%A2%20VR&descAlignY=60&descSize=20" width="100%" />
 
 <!-- Typing SVG Subtitle -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Building+with+Python,+C,+Java+%26+Next.js;Tinkering+with+PC+hardware+%26+VR+tech;Open+source+enthusiast" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=500&lines=Building+with+Python,+C,+Java+%26+Next.js;Tinkering+with+PC+hardware+%26+VR+tech;Open+source+enthusiast" alt="Typing SVG" />
 
 <br />
 
 <!-- Quick Badges -->
-<img src="https://img.shields.io/badge/World_Line-1.048596%25-00d4ff?style=for-the-badge&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/World_Line-1.048596%25-00ff88?style=for-the-badge&logo=react&logoColor=0d1117" />
 <img src="https://img.shields.io/badge/Open_Source-Yes-success?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
-<img src="https://img.shields.io/badge/Status-Online-38bdf8?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Status-Online-22c55e?style=for-the-badge" />
 
 </div>
 
@@ -65,7 +65,7 @@ Welcome to **Enigmyy** — my corner of GitHub for experimenting, building, and 
 <div align="center">
 
 <!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:00d4ff&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:00ff88&height=100&section=footer" width="100%" />
 
 **El. Psy. Kongroo.**
 
